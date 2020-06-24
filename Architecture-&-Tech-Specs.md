@@ -1,6 +1,7 @@
-## High level architecture:
+### High level architecture:
 ![](https://github.com/abhijit-gaonkar/ambitious/blob/master/Architecture.png)
 
+### Tech Specss
 * Application will be maintained in AWS cloud.
 
 * User Stores will comprise of Elasticache Redis and Mysql RDS Database.
