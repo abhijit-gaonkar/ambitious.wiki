@@ -6,6 +6,8 @@
 
 * User Stores will comprise of Elasticache Redis and Mysql RDS Database.
 
+* Product Search will be powered by Elastic Search
+
 * AWS API Gateway will be used for API Gateway.
 
 * AWS ALB will be used for Load Balancer.
@@ -30,6 +32,8 @@
 * Functional tests will be written with Codeception framework.
 
 * Minimum code coverage will be 80%
+
+* Logging, Monitoring and Alerting should be addressed during development.
 
 
 
