@@ -19,7 +19,7 @@
 * Auth Service will be implemented with OAuth 2.0 specifications.
 
 * Components of microservcie can be seen below.
-![](https://github.com/abhijit-gaonkar/ambitious/blob/master/stack.png)
+![](https://github.com/abhijit-gaonkar/ambitious/blob/master/img/stack.png)
 
 * REST services will be build with PHP Slim framework and served by nginx.
 
