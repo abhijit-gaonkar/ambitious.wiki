@@ -1,5 +1,5 @@
 ### High level architecture:
-![](https://github.com/abhijit-gaonkar/ambitious/blob/master/Architecture.png)
+![](https://github.com/abhijit-gaonkar/ambitious/blob/master/img/Architecture.png)
 
 ### Tech Specss
 * Application will be maintained in AWS cloud.
