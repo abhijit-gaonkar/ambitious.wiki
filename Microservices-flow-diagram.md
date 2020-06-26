@@ -1,1 +1,1 @@
-![](https://github.com/abhijit-gaonkar/ambitious/blob/master/ambitious.png)
+![](https://github.com/abhijit-gaonkar/ambitious/blob/master/img/ambitious.png)
