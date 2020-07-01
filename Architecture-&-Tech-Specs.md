@@ -4,7 +4,7 @@
 ### Tech Specss
 * Application will be maintained in AWS cloud.
 
-* User Stores will comprise of Elasticache Redis and Mysql RDS Database.
+* Data Store will comprise of Elasticache Redis and Mysql RDS Database.
 
 * Product Search will be powered by Elastic Search
 
