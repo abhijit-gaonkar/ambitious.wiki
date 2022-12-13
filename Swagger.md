@@ -1,1 +1,1 @@
-Open [swagger](https://github.com/abhijit-gaonkar/ambitious/blob/master/swagger.yml) doc in https://editor.swagger.io/
+Open [swagger](https://abhijit-gaonkar.github.io/ambitious/) doc.
